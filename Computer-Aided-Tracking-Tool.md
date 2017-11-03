@@ -30,6 +30,6 @@ Here is a fast guideline on how to use the tool. A [visual step-by-step tutorial
 
 11 - Create a spreadsheet with all the track data through the 'calculate distance' button. The spreadsheet can be used to create distance/movement graphs. The file will be saved on the same directory as the video.
 
-Main screen:
+Video tracking tool main screen with two tracks mapped:
 
 ![](https://raw.githubusercontent.com/rmaalmeida/CATT/master/MainScreen.PNG)
